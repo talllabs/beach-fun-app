@@ -2597,10 +2597,10 @@
    "date": "2026-12-15",
    "beach": "carlsbad",
    "temp": {
-    "value": 71.1,
+    "value": 71.2,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2615,10 +2615,10 @@
    "date": "2026-12-15",
    "beach": "dana-point-harbor",
    "temp": {
-    "value": 71.4,
+    "value": 71.3,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2633,10 +2633,10 @@
    "date": "2026-12-15",
    "beach": "doheny",
    "temp": {
-    "value": 71.4,
+    "value": 71.3,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2654,7 +2654,7 @@
     "value": 71.2,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2672,7 +2672,7 @@
     "value": 71.4,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2687,10 +2687,10 @@
    "date": "2026-12-15",
    "beach": "monarch",
    "temp": {
-    "value": 71.4,
+    "value": 71.3,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2708,7 +2708,7 @@
     "value": 71.1,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2723,10 +2723,10 @@
    "date": "2026-12-15",
    "beach": "salt-creek",
    "temp": {
-    "value": 71.4,
+    "value": 71.3,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2744,7 +2744,7 @@
     "value": 70.4,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2759,10 +2759,10 @@
    "date": "2026-12-15",
    "beach": "san-onofre",
    "temp": {
-    "value": 70,
+    "value": 70.2,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2777,10 +2777,10 @@
    "date": "2026-12-15",
    "beach": "strands",
    "temp": {
-    "value": 71.4,
+    "value": 71.3,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
@@ -2795,10 +2795,10 @@
    "date": "2026-12-15",
    "beach": "trestles",
    "temp": {
-    "value": 71.1,
+    "value": 71,
     "station": "Open-Meteo model at this beach",
     "source": "model",
-    "observed": "2026-12-15T03:30",
+    "observed": "2026-12-15T23:00",
     "regional": false
    },
    "grade": {
