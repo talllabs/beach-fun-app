@@ -5400,6 +5400,222 @@
     "kind": "nearby",
     "miles": 2.1
    }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "carlsbad",
+   "temp": {
+    "value": 67.9,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-18",
+    "station": "Carlsbad, projection of Cerezo Dr.",
+    "kind": "nearby",
+    "miles": 2.3
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "dana-point-harbor",
+   "temp": {
+    "value": 67.5,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-18",
+    "station": "Dana Point Harbor, Harbor Patrol Dock",
+    "kind": "local",
+    "miles": 0.3
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "doheny",
+   "temp": {
+    "value": 67.5,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "C",
+    "sampled": "2026-12-25",
+    "station": "Doheny State Beach - Mid Beach",
+    "kind": "local",
+    "miles": 0
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "huntington",
+   "temp": {
+    "value": 67.4,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-25",
+    "station": "Huntington City Beach - Huntington Street",
+    "kind": "local",
+    "miles": 0.5
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "laguna",
+   "temp": {
+    "value": 68.4,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A",
+    "sampled": "2026-12-25",
+    "station": "Laguna Beach- Laguna Main Beach",
+    "kind": "local",
+    "miles": 0.1
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "monarch",
+   "temp": {
+    "value": 68.4,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-18",
+    "station": "Monarch Beach",
+    "kind": "local",
+    "miles": 0.2
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "newport",
+   "temp": {
+    "value": 69.2,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "D",
+    "sampled": "2026-12-25",
+    "station": "Balboa Beach- projection of 15th/16th Street",
+    "kind": "local",
+    "miles": 0.5
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "salt-creek",
+   "temp": {
+    "value": 68.4,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A",
+    "sampled": "2026-12-18",
+    "station": "Salt Creek County Beach",
+    "kind": "local",
+    "miles": 0.2
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "san-clemente",
+   "temp": {
+    "value": 67.5,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-25",
+    "station": "San Clemente - Clock Tower North",
+    "kind": "local",
+    "miles": 0.1
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "san-onofre",
+   "temp": {
+    "value": 68.5,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-25",
+    "station": "Riviera Beach (Point Zero)",
+    "kind": "nearby",
+    "miles": 3.5
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "strands",
+   "temp": {
+    "value": 68.4,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-18",
+    "station": "Dana Point - Dana Strands Beach",
+    "kind": "local",
+    "miles": 0.2
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "beach": "trestles",
+   "temp": {
+    "value": 67.5,
+    "station": "Open-Meteo model at this beach",
+    "source": "model",
+    "observed": "2026-12-28T15:45",
+    "regional": false
+   },
+   "grade": {
+    "grade": "A+",
+    "sampled": "2026-12-25",
+    "station": "Riviera Beach (Point Zero)",
+    "kind": "nearby",
+    "miles": 2.1
+   }
   }
  ]
 }
